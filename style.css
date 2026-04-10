@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #020617;
+    /* dark but clean */
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+    height: 200vh;
+    position: relative;
+}
+
+.hero-inner {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ✅ FIXED HEADING (VISIBLE NOW) */
+.heading {
+    font-size: 60px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    /* IMPORTANT FIX */
+}
+
+.heading span {
+    display: inline-block;
+    letter-spacing: 10px;
+}
+
+/* Stats */
+.stats {
+    margin-top: 20px;
+}
+
+.stat {
+    opacity: 0;
+    margin: 8px;
+    font-size: 18px;
+    color: #e2e8f0;
+}
+
+/* ✅ FIXED CAR VISIBILITY */
+.car {
+    width: 140px;
+    position: absolute;
+    bottom: 40px;
+    left: -150px;
+
+    filter: drop-shadow(0 0 10px white);
+    /* glow effect */
+    background: white;
+    /* makes it visible */
+    padding: 5px;
+    border-radius: 10px;
+}
